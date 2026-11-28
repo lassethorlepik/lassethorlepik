@@ -13,18 +13,18 @@
 
 ```text
 💬 Programming Languages: 
-Other                    10 hrs 34 mins      ███████████░░░░░░░░░░░░░░   45.72 % 
-C++                      8 hrs 30 mins       █████████░░░░░░░░░░░░░░░░   36.76 % 
-Python                   1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
-Markdown                 1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
-JSON                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+Other                    10 hrs 23 mins      ████████████░░░░░░░░░░░░░   49.85 % 
+C++                      7 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   35.50 % 
+Python                   1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+Markdown                 48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Bash                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 7 mins       █████████████████████████   100.00 % 
+Claude Code              20 hrs 50 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 27/11/2026 23:38:44 UTC
+ Last Updated on 28/11/2026 22:12:05 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
