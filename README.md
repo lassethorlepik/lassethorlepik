@@ -7,26 +7,26 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C048%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C058%20hrs%2037%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-C++                      16 hrs 57 mins      ████████████░░░░░░░░░░░░░   47.39 % 
-Other                    6 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-Lua                      4 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
-Python                   1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Todotxt                  1 hr 56 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+C++                      17 hrs 1 min        ███████████░░░░░░░░░░░░░░   42.73 % 
+Other                    9 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   22.81 % 
+Text                     8 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
+Python                   4 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+Lua                      30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 43 mins      ██████████████░░░░░░░░░░░   57.92 % 
-Codex Vscode             13 hrs 14 mins      █████████░░░░░░░░░░░░░░░░   37.00 % 
-VS Code                  1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+Claude Code              26 hrs 1 min        ████████████████░░░░░░░░░   65.29 % 
+Codex Vscode             13 hrs 14 mins      ████████░░░░░░░░░░░░░░░░░   33.22 % 
+VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
 ```
 
 
- Last Updated on 11/12/2026 07:43:44 UTC
+ Last Updated on 12/12/2026 07:46:57 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
