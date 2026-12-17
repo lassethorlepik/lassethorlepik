@@ -13,21 +13,20 @@
 
 ```text
 💬 Programming Languages: 
-Python                   19 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   28.60 % 
-Other                    15 hrs 8 mins       ██████░░░░░░░░░░░░░░░░░░░   22.05 % 
-C++                      13 hrs 25 mins      █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Text                     9 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
-Markdown                 7 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Python                   19 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   28.42 % 
+Other                    17 hrs 10 mins      ██████░░░░░░░░░░░░░░░░░░░   24.82 % 
+C++                      10 hrs 38 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+Text                     9 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Markdown                 8 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
 
 🔥 Editors: 
-Claude Code              66 hrs 8 mins       ████████████████████████░   96.24 % 
-Codex Vscode             1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-VS Code                  23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-Codex Exec               21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Claude Code              67 hrs 34 mins      ████████████████████████░   97.67 % 
+Codex Exec               1 hr 12 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+VS Code                  23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 ```
 
 
- Last Updated on 16/12/2026 22:43:17 UTC
+ Last Updated on 17/12/2026 19:53:14 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
