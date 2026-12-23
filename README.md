@@ -7,27 +7,28 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C118%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C129%20hrs%2056%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    15 hrs 58 mins      █████████░░░░░░░░░░░░░░░░   35.69 % 
-unity                    12 hrs 46 mins      ███████░░░░░░░░░░░░░░░░░░   28.53 % 
-Python                   6 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
-Markdown                 2 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
-C++                      1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+unity                    16 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   32.08 % 
+Other                    13 hrs 24 mins      ███████░░░░░░░░░░░░░░░░░░   26.73 % 
+Python                   7 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+C++                      2 hrs 47 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+Markdown                 2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
 
 🔥 Editors: 
-Claude Code              38 hrs 35 mins      ██████████████████████░░░   86.24 % 
-Unity                    4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
-Codex Exec               1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
-VS Code                  20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
+Claude Code              43 hrs 28 mins      ██████████████████████░░░   86.72 % 
+Unity                    5 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
+Codex Exec               51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+VS Code                  25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+Blender                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 ```
 
 
- Last Updated on 22/12/2026 20:58:47 UTC
+ Last Updated on 23/12/2026 20:50:54 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
