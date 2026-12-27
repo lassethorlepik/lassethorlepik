@@ -13,22 +13,22 @@
 
 ```text
 💬 Programming Languages: 
-Other                    27 hrs 18 mins      █████████░░░░░░░░░░░░░░░░   35.51 % 
-unity                    21 hrs 44 mins      ███████░░░░░░░░░░░░░░░░░░   28.27 % 
-Python                   9 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Markdown                 7 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
-C++                      2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
+Other                    26 hrs 46 mins      ██████████░░░░░░░░░░░░░░░   38.52 % 
+unity                    17 hrs 18 mins      ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+Python                   8 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+Markdown                 7 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+C++                      2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
 
 🔥 Editors: 
-Claude Code              67 hrs 58 mins      ██████████████████████░░░   88.69 % 
-Unity                    7 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
-VS Code                  51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-Blender                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
-Opencode Cli             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Claude Code              61 hrs 39 mins      ██████████████████████░░░   89.01 % 
+Unity                    5 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
+VS Code                  51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+Opencode Cli             44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Blender                  18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
 ```
 
 
- Last Updated on 26/12/2026 19:33:32 UTC
+ Last Updated on 27/12/2026 19:56:36 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
