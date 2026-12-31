@@ -7,28 +7,28 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C150%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C153%20hrs%2042%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    22 hrs 22 mins      █████████████░░░░░░░░░░░░   52.00 % 
-Markdown                 6 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-unity                    5 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-Python                   4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.63 % 
-C++                      1 hr 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+Other                    19 hrs 42 mins      ████████████████░░░░░░░░░   63.03 % 
+Markdown                 7 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
+Python                   1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+C++                      1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+unity                    49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 
 🔥 Editors: 
-Claude Code              37 hrs 36 mins      ██████████████████████░░░   87.44 % 
-Opencode Cli             2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
-Unity                    2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-VS Code                  30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Blender                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+Claude Code              27 hrs 23 mins      ██████████████████████░░░   87.59 % 
+Opencode Cli             2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+Unity                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+VS Code                  21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Blender                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
 ```
 
 
- Last Updated on 30/12/2026 23:41:39 UTC
+ Last Updated on 31/12/2026 21:29:06 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
